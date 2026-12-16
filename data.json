@@ -1886,6 +1886,44 @@
       "cx": 0.31248
     }
   },
+  "cn_t_34_85_tpo_50": {
+    "zoom": 3.8,
+    "convergence": 800,
+    "laser": false,
+    "coords": [
+      0.0352,
+      -0.3301
+    ],
+    "standard": "type_56_apbc",
+    "type_56_ap": {
+      "type": "aphe_tank",
+      "speed": 792.0,
+      "mass": 9.2,
+      "caliber": 0.085,
+      "cx": 0.6106
+    },
+    "type_56_apbc": {
+      "type": "aphebc_tank",
+      "speed": 792.0,
+      "mass": 9.2,
+      "caliber": 0.085,
+      "cx": 0.33085
+    },
+    "type_56_apcr": {
+      "type": "apcr_tank",
+      "speed": 1050.0,
+      "mass": 4.99,
+      "caliber": 0.085,
+      "cx": 0.4779
+    },
+    "type_56_he": {
+      "type": "he_frag_tank",
+      "speed": 785.0,
+      "mass": 9.54,
+      "caliber": 0.085,
+      "cx": 0.31248
+    }
+  },
   "cn_t_34_85_zis_53_no215": {
     "zoom": 3.8,
     "convergence": 800,
@@ -2495,6 +2533,37 @@
       "mass": 1.4,
       "caliber": 0.047,
       "cx": null
+    }
+  },
+  "cn_vn_20": {
+    "zoom": 6.0,
+    "convergence": 1000,
+    "laser": true,
+    "coords": [
+      0.3487,
+      -0.5318
+    ],
+    "standard": "30mm_zpz02_apds",
+    "30mm_dtc10_30": {
+      "type": "apds_fs_long_tank",
+      "speed": 1310.0,
+      "mass": 0.13,
+      "caliber": 0.01,
+      "cx": 0.25
+    },
+    "30mm_zpz02_apds": {
+      "type": "apds_autocannon",
+      "speed": 1180.0,
+      "mass": 0.286,
+      "caliber": 0.018,
+      "cx": 0.12
+    },
+    "30mm_zpz02_hei": {
+      "type": "he_frag_i",
+      "speed": 960.0,
+      "mass": 0.389,
+      "caliber": 0.03,
+      "cx": 0.29841
     }
   },
   "cn_vt_4": {
@@ -6282,6 +6351,37 @@
       "cx": 0.375
     }
   },
+  "fr_vbci_philoctetes": {
+    "zoom": 2.0,
+    "convergence": 1000,
+    "laser": true,
+    "coords": [
+      0.5564,
+      0.7894
+    ],
+    "standard": "40mm_gpr_ke_t_apfsds",
+    "40mm_gpr_ab_t_he": {
+      "type": "he_frag_dist_fuse",
+      "speed": 1000.0,
+      "mass": 0.98,
+      "caliber": 0.04,
+      "cx": 0.5
+    },
+    "40mm_gpr_ke_t_apfsds": {
+      "type": "apds_fs_long_tank",
+      "speed": 1510.0,
+      "mass": 0.34,
+      "caliber": 0.012,
+      "cx": 0.37154
+    },
+    "40mm_gpr_pd_t_he": {
+      "type": "he_frag_tank",
+      "speed": 1000.0,
+      "mass": 0.98,
+      "caliber": 0.04,
+      "cx": 0.5
+    }
+  },
   "fr_vextra_105": {
     "zoom": 2.0,
     "convergence": 1000,
@@ -7030,14 +7130,14 @@
     "standard": "76mm_1910_shrapnel",
     "76mm_1910_he": {
       "type": "he_frag_tank",
-      "speed": 381.0,
+      "speed": 275.0,
       "mass": 6.4,
       "caliber": 0.076,
       "cx": 0.45638
     },
     "76mm_1910_shrapnel": {
       "type": "shrapnel_tank",
-      "speed": 381.0,
+      "speed": 275.0,
       "mass": 6.5,
       "caliber": 0.076,
       "cx": 0.45638
@@ -7054,14 +7154,14 @@
     "standard": "76mm_1910_shrapnel",
     "76mm_1910_he": {
       "type": "he_frag_tank",
-      "speed": 381.0,
+      "speed": 275.0,
       "mass": 6.4,
       "caliber": 0.076,
       "cx": 0.45638
     },
     "76mm_1910_shrapnel": {
       "type": "shrapnel_tank",
-      "speed": 381.0,
+      "speed": 275.0,
       "mass": 6.5,
       "caliber": 0.076,
       "cx": 0.45638
@@ -7504,6 +7604,37 @@
       "mass": 3.2,
       "caliber": 0.076,
       "cx": null
+    }
+  },
+  "germ_leopard_1a3": {
+    "zoom": 8.0,
+    "convergence": 1200,
+    "laser": false,
+    "coords": [
+      -0.0245,
+      0.3916
+    ],
+    "standard": "105mm_dm13",
+    "105mm_dm12": {
+      "type": "heat_fs_tank",
+      "speed": 1173.5,
+      "mass": 10.5,
+      "caliber": 0.105,
+      "cx": 0.52416
+    },
+    "105mm_dm13": {
+      "type": "apds_tank",
+      "speed": 1478.3,
+      "mass": 4.0,
+      "caliber": 0.06,
+      "cx": 0.15718
+    },
+    "105mm_dm502": {
+      "type": "hesh_tank",
+      "speed": 731.5,
+      "mass": 11.2,
+      "caliber": 0.105,
+      "cx": 0.69212
     }
   },
   "germ_leopard_1a5": {
@@ -8919,8 +9050,8 @@
     "convergence": 800,
     "laser": false,
     "coords": [
-      0.681,
-      -0.4769
+      0.7648,
+      -0.548
     ],
     "standard": "128mm_pzrg_40_43",
     "128mm_pzrg_39_43": {
@@ -14687,6 +14818,44 @@
       "cx": null
     }
   },
+  "it_c1_ariete_hitfact_mk2": {
+    "zoom": 8.0,
+    "convergence": 1000,
+    "laser": true,
+    "coords": [
+      0.3134,
+      0.9112
+    ],
+    "standard": "120mm_dm53",
+    "120mm_dm12a1": {
+      "type": "heat_fs_tank",
+      "speed": 1140.0,
+      "mass": 13.5,
+      "caliber": 0.12,
+      "cx": 0.55327
+    },
+    "120mm_dm53": {
+      "type": "apds_fs_long_l30_tank",
+      "speed": 1670.0,
+      "mass": 5.0,
+      "caliber": 0.023,
+      "cx": 0.74
+    },
+    "120mm_f1_he": {
+      "type": "he_frag_fs_tank",
+      "speed": 1050.0,
+      "mass": 16.8,
+      "caliber": 0.12,
+      "cx": null
+    },
+    "120mm_m322": {
+      "type": "apds_fs_long_l30_tank",
+      "speed": 1705.0,
+      "mass": 5.6,
+      "caliber": 0.025,
+      "cx": 0.73
+    }
+  },
   "it_c1_ariete_preserie": {
     "zoom": 8.0,
     "convergence": 1000,
@@ -18352,7 +18521,7 @@
   },
   "jp_stingray": {
     "zoom": 7.0,
-    "convergence": null,
+    "convergence": 1000,
     "laser": true,
     "coords": [
       0.3938,
@@ -20007,6 +20176,23 @@
       "mass": 2.477,
       "caliber": 0.05,
       "cx": 0.25759
+    }
+  },
+  "sw_aero_mr_vp": {
+    "zoom": 1.9,
+    "convergence": null,
+    "laser": false,
+    "coords": [
+      0.1279,
+      0.0
+    ],
+    "standard": "ap_i_ball",
+    "ap_i_ball": {
+      "type": "ap_i_ball",
+      "speed": 817.5,
+      "mass": 0.01,
+      "caliber": 0.008,
+      "cx": 0.35262
     }
   },
   "sw_bkan_1c": {
@@ -26260,14 +26446,14 @@
     "standard": "76mm_1910_shrapnel",
     "76mm_1910_he": {
       "type": "he_frag_tank",
-      "speed": 381.0,
+      "speed": 275.0,
       "mass": 6.4,
       "caliber": 0.076,
       "cx": 0.45638
     },
     "76mm_1910_shrapnel": {
       "type": "shrapnel_tank",
-      "speed": 381.0,
+      "speed": 275.0,
       "mass": 6.5,
       "caliber": 0.076,
       "cx": 0.45638
@@ -26922,8 +27108,8 @@
       0.2357,
       0.4495
     ],
-    "standard": "stock",
-    "stock": {
+    "standard": "ap_ball",
+    "ap_ball": {
       "type": "ap_ball",
       "speed": 853.0,
       "mass": 0.011,
@@ -27867,24 +28053,17 @@
       0.1057,
       0.0027
     ],
-    "standard": "7_92mm_BESA_universal",
-    "7_92mm_BESA_AP": {
+    "standard": "ap_ball",
+    "ap_ball": {
       "type": "ap_ball",
       "speed": 783.0,
       "mass": 0.011,
       "caliber": 0.008,
       "cx": null
     },
-    "7_92mm_BESA_API": {
+    "i_t_ball": {
       "type": "i_t_ball",
       "speed": 771.0,
-      "mass": 0.011,
-      "caliber": 0.008,
-      "cx": null
-    },
-    "7_92mm_BESA_universal": {
-      "type": "ap_ball",
-      "speed": 783.0,
       "mass": 0.011,
       "caliber": 0.008,
       "cx": null
@@ -28260,6 +28439,23 @@
       "mass": 3.0,
       "caliber": 0.075,
       "cx": null
+    }
+  },
+  "us_himag": {
+    "zoom": 2.6,
+    "convergence": 800,
+    "laser": true,
+    "coords": [
+      -0.2519,
+      0.7361
+    ],
+    "standard": "75mm_xm885",
+    "75mm_xm885": {
+      "type": "apds_fs_tungsten_l10_l15_tank",
+      "speed": 1463.0,
+      "mass": 2.27,
+      "caliber": 0.026,
+      "cx": 0.5
     }
   },
   "us_hstv_l": {
@@ -32303,7 +32499,7 @@
   },
   "us_stingray": {
     "zoom": 7.0,
-    "convergence": null,
+    "convergence": 1000,
     "laser": true,
     "coords": [
       0.3938,
@@ -32341,7 +32537,7 @@
   },
   "us_stingray_2": {
     "zoom": 7.0,
-    "convergence": null,
+    "convergence": 1000,
     "laser": true,
     "coords": [
       0.4032,
@@ -33772,6 +33968,40 @@
       "cx": 0.51805
     }
   },
+  "ussr_aero_nkl_26": {
+    "zoom": 1.9,
+    "convergence": null,
+    "laser": false,
+    "coords": [
+      0.1279,
+      0.0
+    ],
+    "standard": "ap_i_ball",
+    "ap_i_ball": {
+      "type": "ap_i_ball",
+      "speed": 817.5,
+      "mass": 0.01,
+      "caliber": 0.008,
+      "cx": 0.35262
+    }
+  },
+  "ussr_aero_nkl_26_42": {
+    "zoom": 1.9,
+    "convergence": null,
+    "laser": false,
+    "coords": [
+      0.205,
+      0.0005
+    ],
+    "standard": "ap_i_ball",
+    "ap_i_ball": {
+      "type": "ap_i_ball",
+      "speed": 817.5,
+      "mass": 0.01,
+      "caliber": 0.008,
+      "cx": 0.35262
+    }
+  },
   "ussr_asu_57": {
     "zoom": 5.1,
     "convergence": 800,
@@ -34513,14 +34743,14 @@
     "standard": "76mm_1910_shrapnel",
     "76mm_1910_he": {
       "type": "he_frag_tank",
-      "speed": 381.0,
+      "speed": 275.0,
       "mass": 6.4,
       "caliber": 0.076,
       "cx": 0.45638
     },
     "76mm_1910_shrapnel": {
       "type": "shrapnel_tank",
-      "speed": 381.0,
+      "speed": 275.0,
       "mass": 6.5,
       "caliber": 0.076,
       "cx": 0.45638
@@ -34534,25 +34764,18 @@
       0.3601,
       -0.0041
     ],
-    "standard": "7_62mm_DT_APIT",
-    "7_62mm_DT_API": {
+    "standard": "ap_i_t_ball",
+    "ap_i_ball": {
       "type": "ap_i_ball",
       "speed": 817.5,
       "mass": 0.01,
       "caliber": 0.008,
       "cx": 0.35262
     },
-    "7_62mm_DT_APIT": {
+    "ap_i_t_ball": {
       "type": "ap_i_t_ball",
       "speed": 865.0,
       "mass": 0.009,
-      "caliber": 0.008,
-      "cx": 0.35262
-    },
-    "7_62mm_DT_universal": {
-      "type": "ap_i_ball",
-      "speed": 817.5,
-      "mass": 0.01,
       "caliber": 0.008,
       "cx": 0.35262
     }
@@ -39242,6 +39465,44 @@
     },
     "125mm_3of_26": {
       "type": "he_frag_fs_tank",
+      "speed": 850.0,
+      "mass": 23.0,
+      "caliber": 0.125,
+      "cx": 0.431
+    }
+  },
+  "ussr_t_80bv_rm": {
+    "zoom": 2.7,
+    "convergence": 1000,
+    "laser": true,
+    "coords": [
+      0.5611,
+      -0.7367
+    ],
+    "standard": "125mm_3bm60",
+    "125mm_3bk_18m": {
+      "type": "heat_fs_tank",
+      "speed": 905.0,
+      "mass": 19.0,
+      "caliber": 0.125,
+      "cx": 0.66
+    },
+    "125mm_3bm46": {
+      "type": "apds_fs_long_l30_tank",
+      "speed": 1700.0,
+      "mass": 4.85,
+      "caliber": 0.025,
+      "cx": 0.53816
+    },
+    "125mm_3bm60": {
+      "type": "apds_fs_long_l30_tank",
+      "speed": 1660.0,
+      "mass": 5.12,
+      "caliber": 0.022,
+      "cx": 0.843
+    },
+    "125mm_3of_26_edkv": {
+      "type": "he_frag_dist_fuse",
       "speed": 850.0,
       "mass": 23.0,
       "caliber": 0.125,
